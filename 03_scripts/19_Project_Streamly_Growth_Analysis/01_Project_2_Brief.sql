@@ -1,6 +1,6 @@
 -- SQL for Everyone: From Zero to Confident
 -- Chapter 19: Project: Streamly Growth Analysis
--- Lesson 19.1: Project 2 Brief
+-- Lesson 19.1: Streamly Project Brief
 -- Database: streamly (setup: 00_setup/streamly-setup)
 -- Run it in your browser, nothing to install: https://www.codepion.com/exercises/udemy-sql-course/playground/project-2-brief/
 

@@ -1,6 +1,6 @@
 -- SQL for Everyone: From Zero to Confident
 -- Chapter 13: Project: Brewhouse Sales Analysis
--- Lesson 13.5: Part 4: Turn It into a Report
+-- Lesson 13.5: Turn It into a Report
 -- Database: brewhouse (setup: 00_setup/brewhouse-setup)
 -- Run it in your browser, nothing to install: https://www.codepion.com/exercises/udemy-sql-course/playground/part-4-turn-it-into-a-report/
 -- This lesson changes data. To start over: docker compose down -v, then docker compose up -d --wait

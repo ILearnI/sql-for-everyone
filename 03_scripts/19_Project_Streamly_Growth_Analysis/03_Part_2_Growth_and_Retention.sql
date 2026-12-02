@@ -1,6 +1,6 @@
 -- SQL for Everyone: From Zero to Confident
 -- Chapter 19: Project: Streamly Growth Analysis
--- Lesson 19.3: Part 2: Growth and Retention
+-- Lesson 19.3: Growth and Retention
 -- Database: streamly (setup: 00_setup/streamly-setup)
 -- Run it in your browser, nothing to install: https://www.codepion.com/exercises/udemy-sql-course/playground/part-2-growth-and-retention/
 

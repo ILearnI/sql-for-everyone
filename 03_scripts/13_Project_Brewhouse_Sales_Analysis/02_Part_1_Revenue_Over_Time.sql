@@ -1,6 +1,6 @@
 -- SQL for Everyone: From Zero to Confident
 -- Chapter 13: Project: Brewhouse Sales Analysis
--- Lesson 13.2: Part 1: Revenue Over Time
+-- Lesson 13.2: Revenue Over Time
 -- Database: brewhouse (setup: 00_setup/brewhouse-setup)
 -- Run it in your browser, nothing to install: https://www.codepion.com/exercises/udemy-sql-course/playground/part-1-revenue-over-time/
 

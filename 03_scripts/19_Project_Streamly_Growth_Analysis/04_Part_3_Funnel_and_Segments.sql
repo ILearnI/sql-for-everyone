@@ -1,6 +1,6 @@
 -- SQL for Everyone: From Zero to Confident
 -- Chapter 19: Project: Streamly Growth Analysis
--- Lesson 19.4: Part 3: Funnel and Segments
+-- Lesson 19.4: Funnel and Segments
 -- Database: streamly (setup: 00_setup/streamly-setup)
 -- Run it in your browser, nothing to install: https://www.codepion.com/exercises/udemy-sql-course/playground/part-3-funnel-and-segments/
 

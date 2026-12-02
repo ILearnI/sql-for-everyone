@@ -1,6 +1,6 @@
 -- SQL for Everyone: From Zero to Confident
 -- Chapter 19: Project: Streamly Growth Analysis
--- Lesson 19.2: Part 1: Clean the Data
+-- Lesson 19.2: Clean the Data
 -- Database: streamly (setup: 00_setup/streamly-setup)
 -- Run it in your browser, nothing to install: https://www.codepion.com/exercises/udemy-sql-course/playground/part-1-clean-the-data/
 -- This lesson changes data. To start over: docker compose down -v, then docker compose up -d --wait

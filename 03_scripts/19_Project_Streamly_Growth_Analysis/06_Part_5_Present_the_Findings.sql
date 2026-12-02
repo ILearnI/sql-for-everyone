@@ -1,6 +1,6 @@
 -- SQL for Everyone: From Zero to Confident
 -- Chapter 19: Project: Streamly Growth Analysis
--- Lesson 19.6: Part 5: Present the Findings
+-- Lesson 19.6: Present the Findings
 -- Database: streamly (setup: 00_setup/streamly-setup)
 -- Run it in your browser, nothing to install: https://www.codepion.com/exercises/udemy-sql-course/playground/part-5-present-the-findings/
 -- This lesson changes data. To start over: docker compose down -v, then docker compose up -d --wait

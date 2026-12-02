@@ -1,6 +1,6 @@
 -- SQL for Everyone: From Zero to Confident
 -- Chapter 13: Project: Brewhouse Sales Analysis
--- Lesson 13.3: Part 2: Customers
+-- Lesson 13.3: Customers
 -- Database: brewhouse (setup: 00_setup/brewhouse-setup)
 -- Run it in your browser, nothing to install: https://www.codepion.com/exercises/udemy-sql-course/playground/part-2-customers/
 

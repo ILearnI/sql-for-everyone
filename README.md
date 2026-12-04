@@ -15,13 +15,15 @@ Start with the [setup guide](00_setup/README.md). It covers three ways to run th
 ## What is in this repository
 
 ```
-00_setup/       how to run the queries, plus ready-to-use Docker packages for the two databases
-01_datasets/    description of the Brewhouse and Streamly databases, and the CSV files for the import lessons
+00_setup/       how to run the queries, plus ready-to-use Docker packages for every database of the course
+01_datasets/    description of the databases, and the CSV files for the import lessons
 02_docs/        the course outline
 03_scripts/     one SQL file per lesson, grouped by chapter
 ```
 
 Chapters 1 to 13 use the **Brewhouse** database (an online coffee shop). Chapters 14 to 20 use **Streamly** (a video-streaming service).
+The mini-projects, projects and portfolio capstones each use their own database (Citybikes, Charity Run, Skyline, Showtime, Meters,
+Marketplace, Habitly and Supply Chain), each with its own folder in `00_setup`.
 Each script starts with a few comment lines saying which database it needs.
 
 ## The lessons
@@ -61,6 +63,23 @@ Every lesson with queries has its script, a playground (runs in the browser) and
 | 3.5 | NULL and IS NULL | [SQL](03_scripts/03_Filtering_Data/05_NULL_and_IS_NULL.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/null-and-is-null/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/null-and-is-null/) |
 | 3.6 | Regular Expressions | [SQL](03_scripts/03_Filtering_Data/06_Regular_Expressions.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/regular-expressions/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/regular-expressions/) |
 | 3.7 | Filtering Challenge | [SQL](03_scripts/03_Filtering_Data/07_Filtering_Challenge.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/filtering-challenge/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/filtering-challenge/) |
+|  | P1.1 Project Brief |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/operations-manager-project-brief/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/operations-manager-project-brief/) |
+|  | P1.2 Questions 1-2: Riverside Stations and Districts |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-1-2-riverside-stations-and-districts/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-1-2-riverside-stations-and-districts/) |
+|  | P1.3 Questions 3-4: Longest Trips and Free Quick Rides |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-3-4-longest-trips-and-free-quick-rides/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-3-4-longest-trips-and-free-quick-rides/) |
+|  | P1.4 Questions 5-6: New Riders and Missing Bikes |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-5-6-new-riders-and-missing-bikes/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-5-6-new-riders-and-missing-bikes/) |
+|  | P1.5 Questions 7-8: Park Stations and Unhappy Riders |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-7-8-park-stations-and-unhappy-riders/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-7-8-park-stations-and-unhappy-riders/) |
+|  | P1.6 Write It Up |  |  | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/write-it-up/) |
+
+### Mini-Project: The Operations Manager's First Questions
+
+| # | Lesson | Script | Playground | Lesson page |
+|---|---|---|---|---|
+|  | Project Brief | [SQL](03_scripts/03b_Mini_Project_The_Operations_Manager_s_First_Questions/01_Project_Brief.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/operations-manager-project-brief/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/operations-manager-project-brief/) |
+|  | Questions 1-2: Riverside Stations and Districts | [SQL](03_scripts/03b_Mini_Project_The_Operations_Manager_s_First_Questions/02_Questions_1_2_Riverside_Stations_and_Districts.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-1-2-riverside-stations-and-districts/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-1-2-riverside-stations-and-districts/) |
+|  | Questions 3-4: Longest Trips and Free Quick Rides | [SQL](03_scripts/03b_Mini_Project_The_Operations_Manager_s_First_Questions/03_Questions_3_4_Longest_Trips_and_Free_Quick_Rides.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-3-4-longest-trips-and-free-quick-rides/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-3-4-longest-trips-and-free-quick-rides/) |
+|  | Questions 5-6: New Riders and Missing Bikes | [SQL](03_scripts/03b_Mini_Project_The_Operations_Manager_s_First_Questions/04_Questions_5_6_New_Riders_and_Missing_Bikes.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-5-6-new-riders-and-missing-bikes/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-5-6-new-riders-and-missing-bikes/) |
+|  | Questions 7-8: Park Stations and Unhappy Riders | [SQL](03_scripts/03b_Mini_Project_The_Operations_Manager_s_First_Questions/05_Questions_7_8_Park_Stations_and_Unhappy_Riders.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-7-8-park-stations-and-unhappy-riders/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-7-8-park-stations-and-unhappy-riders/) |
+|  | Write It Up |  |  | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/write-it-up/) |
 
 ### Chapter 4: Functions and Expressions
 
@@ -90,6 +109,23 @@ Every lesson with queries has its script, a playground (runs in the browser) and
 | 5.8 | string_agg, array_agg and DISTINCT ON | [SQL](03_scripts/05_Aggregating_Data/08_string_agg_array_agg_and_DISTINCT_ON.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/string-agg-array-agg-and-distinct-on/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/string-agg-array-agg-and-distinct-on/) |
 | 5.9 | Statistics in SQL | [SQL](03_scripts/05_Aggregating_Data/09_Statistics_in_SQL.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/statistics-in-sql/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/statistics-in-sql/) |
 | 5.10 | Aggregation Challenge | [SQL](03_scripts/05_Aggregating_Data/10_Aggregation_Challenge.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/aggregation-challenge/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/aggregation-challenge/) |
+|  | P2.1 The Report Brief |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/the-report-brief/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/the-report-brief/) |
+|  | P2.2 Questions 1-2: Headline Numbers and Monthly Trips |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-1-2-headline-numbers-and-monthly-trips/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-1-2-headline-numbers-and-monthly-trips/) |
+|  | P2.3 Questions 3-4: Busy Hours and Busy Months |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-3-4-busy-hours-and-busy-months/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-3-4-busy-hours-and-busy-months/) |
+|  | P2.4 Questions 5-6: Riders and Stations |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-5-6-riders-and-stations/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-5-6-riders-and-stations/) |
+|  | P2.5 Questions 7-8: The Fleet and the Ratings |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-7-8-the-fleet-and-the-ratings/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-7-8-the-fleet-and-the-ratings/) |
+|  | P2.6 The One-Page Report |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/the-one-page-report/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/the-one-page-report/) |
+
+### Mini-Project: The Monthly Usage Report
+
+| # | Lesson | Script | Playground | Lesson page |
+|---|---|---|---|---|
+|  | The Report Brief | [SQL](03_scripts/05b_Mini_Project_The_Monthly_Usage_Report/01_The_Report_Brief.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/the-report-brief/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/the-report-brief/) |
+|  | Questions 1-2: Headline Numbers and Monthly Trips | [SQL](03_scripts/05b_Mini_Project_The_Monthly_Usage_Report/02_Questions_1_2_Headline_Numbers_and_Monthly_Trips.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-1-2-headline-numbers-and-monthly-trips/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-1-2-headline-numbers-and-monthly-trips/) |
+|  | Questions 3-4: Busy Hours and Busy Months | [SQL](03_scripts/05b_Mini_Project_The_Monthly_Usage_Report/03_Questions_3_4_Busy_Hours_and_Busy_Months.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-3-4-busy-hours-and-busy-months/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-3-4-busy-hours-and-busy-months/) |
+|  | Questions 5-6: Riders and Stations | [SQL](03_scripts/05b_Mini_Project_The_Monthly_Usage_Report/04_Questions_5_6_Riders_and_Stations.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-5-6-riders-and-stations/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-5-6-riders-and-stations/) |
+|  | Questions 7-8: The Fleet and the Ratings | [SQL](03_scripts/05b_Mini_Project_The_Monthly_Usage_Report/05_Questions_7_8_The_Fleet_and_the_Ratings.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-7-8-the-fleet-and-the-ratings/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-7-8-the-fleet-and-the-ratings/) |
+|  | The One-Page Report | [SQL](03_scripts/05b_Mini_Project_The_Monthly_Usage_Report/06_The_One_Page_Report.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/the-one-page-report/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/the-one-page-report/) |
 
 ### Chapter 6: Creating and Changing Data
 
@@ -124,6 +160,25 @@ Every lesson with queries has its script, a playground (runs in the browser) and
 | 7.11 | LATERAL Joins | [SQL](03_scripts/07_Joining_Tables/11_LATERAL_Joins.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/lateral-joins/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/lateral-joins/) |
 | 7.12 | Join Fan-Out: Why Totals Double | [SQL](03_scripts/07_Joining_Tables/12_Join_Fan_Out_Why_Totals_Double.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/join-fan-out-why-totals-double/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/join-fan-out-why-totals-double/) |
 | 7.13 | Joins Challenge | [SQL](03_scripts/07_Joining_Tables/13_Joins_Challenge.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/joins-challenge/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/joins-challenge/) |
+|  | P3.1 The Join Brief |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/the-join-brief/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/the-join-brief/) |
+|  | P3.2 Questions 1-2: Trips with Station Names and Rider Types |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-1-2-trips-with-station-names-and-rider-types/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-1-2-trips-with-station-names-and-rider-types/) |
+|  | P3.3 Questions 3-4: Unused Bikes and Quiet Stations |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-3-4-unused-bikes-and-quiet-stations/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-3-4-unused-bikes-and-quiet-stations/) |
+|  | P3.4 Questions 5-6: Three Tables at Once |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-5-6-three-tables-at-once/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-5-6-three-tables-at-once/) |
+|  | P3.5 Questions 7-8: Busiest Stations and Best Riders |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-7-8-busiest-stations-and-best-riders/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-7-8-busiest-stations-and-best-riders/) |
+|  | P3.6 The Network Report |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/the-network-report/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/the-network-report/) |
+|  | P3.7 Write Up the Network Report |  | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/write-up-the-network-report/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/write-up-the-network-report/) |
+
+### Mini-Project: Who Rides Where
+
+| # | Lesson | Script | Playground | Lesson page |
+|---|---|---|---|---|
+|  | The Join Brief | [SQL](03_scripts/07b_Mini_Project_Who_Rides_Where/01_The_Join_Brief.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/the-join-brief/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/the-join-brief/) |
+|  | Questions 1-2: Trips with Station Names and Rider Types | [SQL](03_scripts/07b_Mini_Project_Who_Rides_Where/02_Questions_1_2_Trips_with_Station_Names_and_Rider_Types.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-1-2-trips-with-station-names-and-rider-types/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-1-2-trips-with-station-names-and-rider-types/) |
+|  | Questions 3-4: Unused Bikes and Quiet Stations | [SQL](03_scripts/07b_Mini_Project_Who_Rides_Where/03_Questions_3_4_Unused_Bikes_and_Quiet_Stations.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-3-4-unused-bikes-and-quiet-stations/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-3-4-unused-bikes-and-quiet-stations/) |
+|  | Questions 5-6: Three Tables at Once | [SQL](03_scripts/07b_Mini_Project_Who_Rides_Where/04_Questions_5_6_Three_Tables_at_Once.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-5-6-three-tables-at-once/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-5-6-three-tables-at-once/) |
+|  | Questions 7-8: Busiest Stations and Best Riders | [SQL](03_scripts/07b_Mini_Project_Who_Rides_Where/05_Questions_7_8_Busiest_Stations_and_Best_Riders.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/questions-7-8-busiest-stations-and-best-riders/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/questions-7-8-busiest-stations-and-best-riders/) |
+|  | The Network Report | [SQL](03_scripts/07b_Mini_Project_Who_Rides_Where/06_The_Network_Report.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/the-network-report/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/the-network-report/) |
+|  | Write Up the Network Report | [SQL](03_scripts/07b_Mini_Project_Who_Rides_Where/07_Write_Up_the_Network_Report.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/write-up-the-network-report/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/write-up-the-network-report/) |
 
 ### Chapter 8: Subqueries and CTEs
 
@@ -208,6 +263,18 @@ Every lesson with queries has its script, a playground (runs in the browser) and
 | 14.6 | Validating Data with Constraints and Checks | [SQL](03_scripts/14_Data_Cleaning_and_Quality/06_Validating_Data_with_Constraints_and_Checks.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/validating-data-with-constraints-and-checks/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/validating-data-with-constraints-and-checks/) |
 | 14.7 | Data Cleaning Challenge | [SQL](03_scripts/14_Data_Cleaning_and_Quality/07_Data_Cleaning_Challenge.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/data-cleaning-challenge/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/data-cleaning-challenge/) |
 
+### Project: Messy Data Rescue
+
+| # | Lesson | Script | Playground | Lesson page |
+|---|---|---|---|---|
+|  | Rescue: The Brief and the Raw File | [SQL](03_scripts/14b_Project_Messy_Data_Rescue/01_Rescue_The_Brief_and_the_Raw_File.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/rescue-the-brief-and-the-raw-file/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/rescue-the-brief-and-the-raw-file/) |
+|  | Rescue: Profile the Mess | [SQL](03_scripts/14b_Project_Messy_Data_Rescue/02_Rescue_Profile_the_Mess.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/rescue-profile-the-mess/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/rescue-profile-the-mess/) |
+|  | Rescue: Fix Names, Emails and Phones | [SQL](03_scripts/14b_Project_Messy_Data_Rescue/03_Rescue_Fix_Names_Emails_and_Phones.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/rescue-fix-names-emails-and-phones/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/rescue-fix-names-emails-and-phones/) |
+|  | Rescue: Fix Dates and Amounts | [SQL](03_scripts/14b_Project_Messy_Data_Rescue/04_Rescue_Fix_Dates_and_Amounts.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/rescue-fix-dates-and-amounts/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/rescue-fix-dates-and-amounts/) |
+|  | Rescue: Remove the Duplicates | [SQL](03_scripts/14b_Project_Messy_Data_Rescue/05_Rescue_Remove_the_Duplicates.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/rescue-remove-the-duplicates/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/rescue-remove-the-duplicates/) |
+|  | Rescue: Rebuild Clean Tables | [SQL](03_scripts/14b_Project_Messy_Data_Rescue/06_Rescue_Rebuild_Clean_Tables.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/rescue-rebuild-clean-tables/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/rescue-rebuild-clean-tables/) |
+|  | Rescue: Checks and Write-Up | [SQL](03_scripts/14b_Project_Messy_Data_Rescue/07_Rescue_Checks_and_Write_Up.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/rescue-checks-and-write-up/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/rescue-checks-and-write-up/) |
+
 ### Chapter 15: Analytics Patterns
 
 | # | Lesson | Script | Playground | Lesson page |
@@ -223,6 +290,18 @@ Every lesson with queries has its script, a playground (runs in the browser) and
 | 15.9 | Top N per Group and Latest Row per Group | [SQL](03_scripts/15_Analytics_Patterns/09_Top_N_per_Group_and_Latest_Row_per_Group.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/top-n-per-group-and-latest-row-per-group/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/top-n-per-group-and-latest-row-per-group/) |
 | 15.10 | Analytics Patterns Challenge | [SQL](03_scripts/15_Analytics_Patterns/10_Analytics_Patterns_Challenge.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/analytics-patterns-challenge/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/analytics-patterns-challenge/) |
 
+### Project: Skyline Airlines Exploration
+
+| # | Lesson | Script | Playground | Lesson page |
+|---|---|---|---|---|
+|  | Skyline: The Brief and the Data | [SQL](03_scripts/15b_Project_Skyline_Airlines_Exploration/01_Skyline_The_Brief_and_the_Data.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/skyline-the-brief-and-the-data/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/skyline-the-brief-and-the-data/) |
+|  | Skyline: Explore the Dimensions | [SQL](03_scripts/15b_Project_Skyline_Airlines_Exploration/02_Skyline_Explore_the_Dimensions.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/skyline-explore-the-dimensions/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/skyline-explore-the-dimensions/) |
+|  | Skyline: Delays and Outliers | [SQL](03_scripts/15b_Project_Skyline_Airlines_Exploration/03_Skyline_Delays_and_Outliers.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/skyline-delays-and-outliers/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/skyline-delays-and-outliers/) |
+|  | Skyline: Routes and Airports | [SQL](03_scripts/15b_Project_Skyline_Airlines_Exploration/04_Skyline_Routes_and_Airports.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/skyline-routes-and-airports/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/skyline-routes-and-airports/) |
+|  | Skyline: Seasons and Weekdays | [SQL](03_scripts/15b_Project_Skyline_Airlines_Exploration/05_Skyline_Seasons_and_Weekdays.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/skyline-seasons-and-weekdays/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/skyline-seasons-and-weekdays/) |
+|  | Skyline: Cancellations and Their Causes | [SQL](03_scripts/15b_Project_Skyline_Airlines_Exploration/06_Skyline_Cancellations_and_Their_Causes.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/skyline-cancellations-and-their-causes/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/skyline-cancellations-and-their-causes/) |
+|  | Skyline: The Summary View | [SQL](03_scripts/15b_Project_Skyline_Airlines_Exploration/07_Skyline_The_Summary_View.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/skyline-the-summary-view/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/skyline-the-summary-view/) |
+
 ### Chapter 16: Data Modeling and Warehousing
 
 | # | Lesson | Script | Playground | Lesson page |
@@ -232,6 +311,23 @@ Every lesson with queries has its script, a playground (runs in the browser) and
 | 16.3 | Slowly Changing Dimensions | [SQL](03_scripts/16_Data_Modeling_and_Warehousing/03_Slowly_Changing_Dimensions.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/slowly-changing-dimensions/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/slowly-changing-dimensions/) |
 | 16.4 | Building a Small Warehouse from the Shop Data | [SQL](03_scripts/16_Data_Modeling_and_Warehousing/04_Building_a_Small_Warehouse_from_the_Shop_Data.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/building-a-small-warehouse-from-the-shop-data/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/building-a-small-warehouse-from-the-shop-data/) |
 | 16.5 | Denormalisation and When to Break the Rules | [SQL](03_scripts/16_Data_Modeling_and_Warehousing/05_Denormalisation_and_When_to_Break_the_Rules.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/denormalisation-and-when-to-break-the-rules/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/denormalisation-and-when-to-break-the-rules/) |
+
+### Project: Showtime Warehouse
+
+| # | Lesson | Script | Playground | Lesson page |
+|---|---|---|---|---|
+|  | Showtime: Brief and Requirements | [SQL](03_scripts/16b_Project_Showtime_Warehouse/01_Showtime_Brief_and_Requirements.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/showtime-brief-and-requirements/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/showtime-brief-and-requirements/) |
+|  | Showtime: Explore the Two Sources | [SQL](03_scripts/16b_Project_Showtime_Warehouse/02_Showtime_Explore_the_Two_Sources.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/showtime-explore-the-two-sources/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/showtime-explore-the-two-sources/) |
+|  | Showtime: Design the Layers | [SQL](03_scripts/16b_Project_Showtime_Warehouse/03_Showtime_Design_the_Layers.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/showtime-design-the-layers/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/showtime-design-the-layers/) |
+|  | Showtime: Raw Layer | [SQL](03_scripts/16b_Project_Showtime_Warehouse/04_Showtime_Raw_Layer.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/showtime-raw-layer/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/showtime-raw-layer/) |
+|  | Showtime: Cleaned Customers | [SQL](03_scripts/16b_Project_Showtime_Warehouse/05_Showtime_Cleaned_Customers.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/showtime-cleaned-customers/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/showtime-cleaned-customers/) |
+|  | Showtime: Cleaned Events and Venues | [SQL](03_scripts/16b_Project_Showtime_Warehouse/06_Showtime_Cleaned_Events_and_Venues.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/showtime-cleaned-events-and-venues/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/showtime-cleaned-events-and-venues/) |
+|  | Showtime: Cleaned Sales | [SQL](03_scripts/16b_Project_Showtime_Warehouse/07_Showtime_Cleaned_Sales.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/showtime-cleaned-sales/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/showtime-cleaned-sales/) |
+|  | Showtime: Dimensions | [SQL](03_scripts/16b_Project_Showtime_Warehouse/08_Showtime_Dimensions.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/showtime-dimensions/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/showtime-dimensions/) |
+|  | Showtime: The Fact Table | [SQL](03_scripts/16b_Project_Showtime_Warehouse/09_Showtime_The_Fact_Table.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/showtime-the-fact-table/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/showtime-the-fact-table/) |
+|  | Showtime: Data Model and Catalog | [SQL](03_scripts/16b_Project_Showtime_Warehouse/10_Showtime_Data_Model_and_Catalog.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/showtime-data-model-and-catalog/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/showtime-data-model-and-catalog/) |
+|  | Showtime: Quality Checks | [SQL](03_scripts/16b_Project_Showtime_Warehouse/11_Showtime_Quality_Checks.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/showtime-quality-checks/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/showtime-quality-checks/) |
+|  | Showtime: Reporting Queries | [SQL](03_scripts/16b_Project_Showtime_Warehouse/12_Showtime_Reporting_Queries.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/showtime-reporting-queries/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/showtime-reporting-queries/) |
 
 ### Chapter 17: Administration and Security
 
@@ -243,6 +339,17 @@ Every lesson with queries has its script, a playground (runs in the browser) and
 | 17.4 | Row-Level Security | [SQL](03_scripts/17_Administration_and_Security/04_Row_Level_Security.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/row-level-security/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/row-level-security/) |
 | 17.5 | Backup and Restore with pg_dump | [SQL](03_scripts/17_Administration_and_Security/05_Backup_and_Restore_with_pg_dump.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/backup-and-restore-with-pg-dump/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/backup-and-restore-with-pg-dump/) |
 | 17.6 | Extensions | [SQL](03_scripts/17_Administration_and_Security/06_Extensions.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/extensions/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/extensions/) |
+
+### Project: Performance Clinic
+
+| # | Lesson | Script | Playground | Lesson page |
+|---|---|---|---|---|
+|  | Clinic: Brief and the Data | [SQL](03_scripts/17b_Project_Performance_Clinic/01_Clinic_Brief_and_the_Data.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/clinic-brief-and-the-data/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/clinic-brief-and-the-data/) |
+|  | Clinic: The Baseline and EXPLAIN | [SQL](03_scripts/17b_Project_Performance_Clinic/02_Clinic_The_Baseline_and_EXPLAIN.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/clinic-the-baseline-and-explain/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/clinic-the-baseline-and-explain/) |
+|  | Clinic: The First Index | [SQL](03_scripts/17b_Project_Performance_Clinic/03_Clinic_The_First_Index.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/clinic-the-first-index/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/clinic-the-first-index/) |
+|  | Clinic: Composite and Partial Indexes | [SQL](03_scripts/17b_Project_Performance_Clinic/04_Clinic_Composite_and_Partial_Indexes.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/clinic-composite-and-partial-indexes/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/clinic-composite-and-partial-indexes/) |
+|  | Clinic: Rewriting the Query | [SQL](03_scripts/17b_Project_Performance_Clinic/05_Clinic_Rewriting_the_Query.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/clinic-rewriting-the-query/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/clinic-rewriting-the-query/) |
+|  | Clinic: The Before and After Report | [SQL](03_scripts/17b_Project_Performance_Clinic/06_Clinic_The_Before_and_After_Report.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/clinic-the-before-and-after-report/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/clinic-the-before-and-after-report/) |
 
 ### Chapter 18: SQL in the Real World
 
@@ -276,6 +383,51 @@ Every lesson with queries has its script, a playground (runs in the browser) and
 | 20.5 | Interview Questions: Design, Performance and Theory | [SQL](03_scripts/20_SQL_Interview_Preparation/05_Interview_Questions_Design_Performance_and_Theory.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/interview-questions-design-performance-and-theory/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/interview-questions-design-performance-and-theory/) |
 | 20.6 | Live Coding and Take-Home Habits | [SQL](03_scripts/20_SQL_Interview_Preparation/06_Live_Coding_and_Take_Home_Habits.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/live-coding-and-take-home-habits/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/live-coding-and-take-home-habits/) |
 | 20.7 | Mock Interview: Three Problems Live | [SQL](03_scripts/20_SQL_Interview_Preparation/07_Mock_Interview_Three_Problems_Live.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/mock-interview-three-problems-live/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/mock-interview-three-problems-live/) |
+
+### Portfolio Capstone: Marketplace Growth
+
+| # | Lesson | Script | Playground | Lesson page |
+|---|---|---|---|---|
+|  | Marketplace: Brief and the Data | [SQL](03_scripts/20c_Portfolio_Capstone_Marketplace_Growth/01_Marketplace_Brief_and_the_Data.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/marketplace-brief-and-the-data/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/marketplace-brief-and-the-data/) |
+|  | Marketplace: Data Checks and Cleaning | [SQL](03_scripts/20c_Portfolio_Capstone_Marketplace_Growth/02_Marketplace_Data_Checks_and_Cleaning.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/marketplace-data-checks-and-cleaning/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/marketplace-data-checks-and-cleaning/) |
+|  | Marketplace: Revenue and Growth | [SQL](03_scripts/20c_Portfolio_Capstone_Marketplace_Growth/03_Marketplace_Revenue_and_Growth.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/marketplace-revenue-and-growth/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/marketplace-revenue-and-growth/) |
+|  | Marketplace: Cohorts and Retention | [SQL](03_scripts/20c_Portfolio_Capstone_Marketplace_Growth/04_Marketplace_Cohorts_and_Retention.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/marketplace-cohorts-and-retention/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/marketplace-cohorts-and-retention/) |
+|  | Marketplace: RFM Segmentation | [SQL](03_scripts/20c_Portfolio_Capstone_Marketplace_Growth/05_Marketplace_RFM_Segmentation.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/marketplace-rfm-segmentation/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/marketplace-rfm-segmentation/) |
+|  | Marketplace: Funnels and Conversion | [SQL](03_scripts/20c_Portfolio_Capstone_Marketplace_Growth/06_Marketplace_Funnels_and_Conversion.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/marketplace-funnels-and-conversion/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/marketplace-funnels-and-conversion/) |
+|  | Marketplace: Seller and Product Performance | [SQL](03_scripts/20c_Portfolio_Capstone_Marketplace_Growth/07_Marketplace_Seller_and_Product_Performance.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/marketplace-seller-and-product-performance/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/marketplace-seller-and-product-performance/) |
+|  | Marketplace: Reviews and Quality | [SQL](03_scripts/20c_Portfolio_Capstone_Marketplace_Growth/08_Marketplace_Reviews_and_Quality.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/marketplace-reviews-and-quality/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/marketplace-reviews-and-quality/) |
+|  | Marketplace: The Report Views | [SQL](03_scripts/20c_Portfolio_Capstone_Marketplace_Growth/09_Marketplace_The_Report_Views.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/marketplace-the-report-views/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/marketplace-the-report-views/) |
+|  | Marketplace: Insights and README | [SQL](03_scripts/20c_Portfolio_Capstone_Marketplace_Growth/10_Marketplace_Insights_and_README.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/marketplace-insights-and-readme/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/marketplace-insights-and-readme/) |
+
+### Portfolio Capstone: Product Experiments
+
+| # | Lesson | Script | Playground | Lesson page |
+|---|---|---|---|---|
+|  | Experiments: Brief and the Data | [SQL](03_scripts/20d_Portfolio_Capstone_Product_Experiments/01_Experiments_Brief_and_the_Data.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/experiments-brief-and-the-data/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/experiments-brief-and-the-data/) |
+|  | Experiments: Event Model and Cleaning | [SQL](03_scripts/20d_Portfolio_Capstone_Product_Experiments/02_Experiments_Event_Model_and_Cleaning.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/experiments-event-model-and-cleaning/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/experiments-event-model-and-cleaning/) |
+|  | Experiments: Funnels | [SQL](03_scripts/20d_Portfolio_Capstone_Product_Experiments/03_Experiments_Funnels.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/experiments-funnels/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/experiments-funnels/) |
+|  | Experiments: Sessionization | [SQL](03_scripts/20d_Portfolio_Capstone_Product_Experiments/04_Experiments_Sessionization.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/experiments-sessionization/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/experiments-sessionization/) |
+|  | Experiments: Retention and Stickiness | [SQL](03_scripts/20d_Portfolio_Capstone_Product_Experiments/05_Experiments_Retention_and_Stickiness.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/experiments-retention-and-stickiness/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/experiments-retention-and-stickiness/) |
+|  | Experiments: A/B Test Setup | [SQL](03_scripts/20d_Portfolio_Capstone_Product_Experiments/06_Experiments_A_B_Test_Setup.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/experiments-a-b-test-setup/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/experiments-a-b-test-setup/) |
+|  | Experiments: A/B Test Results | [SQL](03_scripts/20d_Portfolio_Capstone_Product_Experiments/07_Experiments_A_B_Test_Results.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/experiments-a-b-test-results/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/experiments-a-b-test-results/) |
+|  | Experiments: Significance in SQL | [SQL](03_scripts/20d_Portfolio_Capstone_Product_Experiments/08_Experiments_Significance_in_SQL.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/experiments-significance-in-sql/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/experiments-significance-in-sql/) |
+|  | Experiments: Segments and Sanity Checks | [SQL](03_scripts/20d_Portfolio_Capstone_Product_Experiments/09_Experiments_Segments_and_Sanity_Checks.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/experiments-segments-and-sanity-checks/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/experiments-segments-and-sanity-checks/) |
+|  | Experiments: Decision Memo and README | [SQL](03_scripts/20d_Portfolio_Capstone_Product_Experiments/10_Experiments_Decision_Memo_and_README.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/experiments-decision-memo-and-readme/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/experiments-decision-memo-and-readme/) |
+
+### Portfolio Capstone: Supply Chain and Inventory
+
+| # | Lesson | Script | Playground | Lesson page |
+|---|---|---|---|---|
+|  | Supply: Brief and the Data | [SQL](03_scripts/20e_Portfolio_Capstone_Supply_Chain_and_Inventory/01_Supply_Brief_and_the_Data.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/supply-brief-and-the-data/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/supply-brief-and-the-data/) |
+|  | Supply: Inventory Model and Checks | [SQL](03_scripts/20e_Portfolio_Capstone_Supply_Chain_and_Inventory/02_Supply_Inventory_Model_and_Checks.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/supply-inventory-model-and-checks/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/supply-inventory-model-and-checks/) |
+|  | Supply: Running Stock Levels | [SQL](03_scripts/20e_Portfolio_Capstone_Supply_Chain_and_Inventory/03_Supply_Running_Stock_Levels.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/supply-running-stock-levels/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/supply-running-stock-levels/) |
+|  | Supply: Reorder Alerts | [SQL](03_scripts/20e_Portfolio_Capstone_Supply_Chain_and_Inventory/04_Supply_Reorder_Alerts.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/supply-reorder-alerts/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/supply-reorder-alerts/) |
+|  | Supply: Supplier Lateness | [SQL](03_scripts/20e_Portfolio_Capstone_Supply_Chain_and_Inventory/05_Supply_Supplier_Lateness.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/supply-supplier-lateness/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/supply-supplier-lateness/) |
+|  | Supply: ABC Ranking | [SQL](03_scripts/20e_Portfolio_Capstone_Supply_Chain_and_Inventory/06_Supply_ABC_Ranking.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/supply-abc-ranking/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/supply-abc-ranking/) |
+|  | Supply: Stockouts and Lost Sales | [SQL](03_scripts/20e_Portfolio_Capstone_Supply_Chain_and_Inventory/07_Supply_Stockouts_and_Lost_Sales.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/supply-stockouts-and-lost-sales/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/supply-stockouts-and-lost-sales/) |
+|  | Supply: Transfers Between Warehouses | [SQL](03_scripts/20e_Portfolio_Capstone_Supply_Chain_and_Inventory/08_Supply_Transfers_Between_Warehouses.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/supply-transfers-between-warehouses/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/supply-transfers-between-warehouses/) |
+|  | Supply: The Dashboard Views | [SQL](03_scripts/20e_Portfolio_Capstone_Supply_Chain_and_Inventory/09_Supply_The_Dashboard_Views.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/supply-the-dashboard-views/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/supply-the-dashboard-views/) |
+|  | Supply: Recommendations and README | [SQL](03_scripts/20e_Portfolio_Capstone_Supply_Chain_and_Inventory/10_Supply_Recommendations_and_README.sql) | [Run](https://www.codepion.com/exercises/udemy-sql-course/playground/supply-recommendations-and-readme/) | [Open](https://www.codepion.com/exercises/udemy-sql-course/lessons/supply-recommendations-and-readme/) |
 
 ### Conclusion
 

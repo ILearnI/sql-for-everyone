@@ -1,0 +1,26 @@
+# Meters practice database for the course "SQL for Everyone" (Project A4, Performance Clinic).
+# Start it:     docker compose up -d --wait
+# Open psql:    docker compose exec db psql
+# Build data:   \i /work/meters_generate.sql      (inside psql; 500,000 readings, a few seconds)
+# Start over:   docker compose down -v      (deletes your changes), then docker compose up -d --wait
+services:
+  db:
+    image: postgres:17
+    environment:
+      POSTGRES_PASSWORD: sqlcourse        # only used inside this container
+      POSTGRES_DB: meters
+      PGUSER: postgres                    # so that plain "psql" connects without options
+      PGDATABASE: meters
+      PSQLRC: /etc/course.psqlrc          # the course psql settings (short continuation prompt)
+    volumes:
+      - meters_data:/var/lib/postgresql/data
+      - ./init:/docker-entrypoint-initdb.d:ro
+      - ./psqlrc:/etc/course.psqlrc:ro
+      - ./work:/work                      # meters_generate.sql and meters_generate_small.sql
+    healthcheck:
+      test: ["CMD-SHELL", "psql -h 127.0.0.1 -tAc 'SELECT 1' >/dev/null"]
+      interval: 2s
+      timeout: 3s
+      retries: 30
+volumes:
+  meters_data:
